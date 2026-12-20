@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Technoid.pl – polska marka elektroniki użytkowej</title>
+<meta name="description" content="Technoid – polska marka elektroniki użytkowej: drony, latarki, lornetki, odkurzacze, smartwatche i elektronarzędzia. Magazyn w Nysie, wysyłka w 24 h, do 7 lat gwarancji.">
+<meta name="robots" content="noindex">
+<!-- podgląd linku (Messenger, WhatsApp, Discord…) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Technoid.pl">
+<meta property="og:title" content="Technoid.pl – polska marka elektroniki użytkowej">
+<meta property="og:description" content="Drony, latarki, lornetki, odkurzacze, smartwatche i elektronarzędzia. Magazyn w Nysie, wysyłka w 24 h, do 7 lat gwarancji.">
+<meta property="og:url" content="https://diketes.github.io/technoid/">
+<meta property="og:image" content="https://diketes.github.io/technoid/assets/podglad.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Strona Technoid: dron na podświetlanym postumencie, wokół inne produkty">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className = 'js is-loading';</script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/SplitText.min.js" defer></script>
+<script src="vendor/Flip.min.js" defer></script>
+<script src="vendor/ScrambleTextPlugin.min.js" defer></script>
+<script src="vendor/CustomEase.min.js" defer></script>
+<script src="vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="js/dane.js" defer></script>
+<script src="js/tresci.js" defer></script>
+<script src="js/dym.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+
+<!-- ładowanie: krótkie, nigdy nie blokuje dłużej niż ~2 s -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__in">
+    <img class="loader__head" src="assets/logo-glowa.png" alt="" width="56" height="98">
+    <div class="loader__logo">technoid<i>.</i>pl</div>
+    <div class="loader__bar"><i></i></div>
+    <div class="loader__num"><span data-loader-num>0</span>%</div>
+  </div>
+  <div class="loader__wipe"></div>
+</div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<div class="topbar">
+  <div class="topbar__in">
+    <p class="topbar__claims" data-topbar-claims></p>
+    <p class="topbar__contact">
+      <span data-hours></span>
+      <span class="dot">·</span>
+      <a data-tel-link href="tel:+48882406630"><span data-tel>+48 882 406 630</span></a>
+      <span class="dot topbar__mail">·</span>
+      <a class="topbar__mail" data-mail-link href="mailto:zamowienia@technoid.pl"><span data-mail>zamowienia@technoid.pl</span></a>
+    </p>
+  </div>
+</div>
+
+<header class="hdr" data-hdr>
+  <a class="logo" href="#start" aria-label="Technoid.pl – początek strony">
+    <img class="logo__mark" src="assets/logo-glowa.png" alt="" width="56" height="98">
+    <span class="logo__txt">technoid<i>.</i>pl</span>
+  </a>
+  <nav class="nav" aria-label="Menu">
+    <span class="nav__pill" aria-hidden="true"></span>
+    <a href="#oferta">Oferta tygodnia</a>
+    <a href="#kategorie">Kategorie</a>
+    <a href="#bestsellery">Bestsellery</a>
+    <a href="#sklep">Cały sklep</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="hdr__act">
+    <a class="hdr__tel" data-tel-link href="tel:+48882406630"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-tel>+48 882 406 630</span></a>
+    <a class="btn btn--ink btn--sm" data-sklep href="https://technoid.pl/" target="_blank" rel="noopener"><span class="btn__t" data-t="Sklep technoid.pl">Sklep technoid.pl</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger><i></i><i></i></button>
+  </div>
+</header>
+<div class="mnav" data-mnav hidden>
+  <a href="#oferta">Oferta tygodnia</a><a href="#kategorie">Kategorie</a><a href="#bestsellery">Bestsellery</a>
+  <a href="#dron">Dron Iran 2000</a><a href="#sklep">Cały sklep</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a>
+</div>
+
+<main id="tresc">
+
+<!-- =============================================================== 1. STUDIO -->
+<section id="start" class="hero" aria-label="Technoid">
+  <div class="hero__bg" aria-hidden="true"><i class="hero__floor"></i><i class="hero__grid"></i></div>
+  <h1 class="hero__word"><span class="hero__wordIn">TECHNOID</span><span class="sr">Technoid – polska marka elektroniki użytkowej</span></h1>
+  <div class="lamp" aria-hidden="true">
+    <div class="lamp__cord"></div>
+    <div class="lamp__disc"><span>technoid<i>.</i>pl</span></div>
+    <div class="lamp__beam"></div>
+    <div class="lamp__dust"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="ring" data-ring aria-roledescription="karuzela" aria-label="Produkty Technoid – przeciągnij, aby obrócić">
+    <div class="ring__stage" data-ring-stage></div>
+  </div>
+  <div class="pedestal" aria-hidden="true">
+    <div class="pedestal__top"><i></i></div>
+    <div class="pedestal__body"><span class="pedestal__name" data-ring-name></span></div>
+    <div class="pedestal__glow"></div>
+  </div>
+  <div class="hero__info">
+    <p class="kicker kicker--dark" data-scramble>Polska marka · Magazyn w Nysie · Wysyłka w 24 h</p>
+    <p class="hero__lead" data-hero-lead></p>
+    <div class="hero__cta">
+      <a class="btn btn--y" href="#sklep"><span class="btn__t" data-t="Zobacz cały sprzęt">Zobacz cały sprzęt</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--line" href="#oferta"><span class="btn__t" data-t="Oferta tygodnia">Oferta tygodnia</span></a>
+    </div>
+  </div>
+  <div class="pick" data-pick aria-live="polite">
+    <div class="pick__top"><span class="pick__cat" data-ring-cat></span><span class="pick__n"><b data-ring-idx>01</b> / <span data-ring-total>12</span></span></div>
+    <div class="pick__name" data-ring-title></div>
+    <div class="price pick__price"><b data-ring-price></b><s data-ring-old></s><em data-ring-disc></em></div>
+    <div class="pick__low" data-ring-low></div>
+    <div class="pick__row">
+      <button class="rbtn" type="button" data-ring-prev aria-label="Poprzedni produkt"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="rbtn" type="button" data-ring-next aria-label="Następny produkt"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="btn btn--ink btn--sm" type="button" data-ring-open><span class="btn__t" data-t="Podgląd">Podgląd</span></button>
+      <a class="btn btn--line btn--sm" data-ring-link href="https://technoid.pl/" target="_blank" rel="noopener"><span class="btn__t" data-t="Do sklepu">Do sklepu</span></a>
+    </div>
+    <div class="pick__auto" aria-hidden="true"><i data-ring-timer></i></div>
+  </div>
+  <a class="hero__scroll" href="#oferta" aria-label="Przewiń dalej"><span>Przewiń</span><i></i></a>
+</section>
+
+<!-- =============================================================== 2. PASKI -->
+<section class="bands" aria-label="Dlaczego Technoid">
+  <div class="band band--y" data-band><div class="band__track" data-band-track></div></div>
+  <div class="band band--d" data-band data-band-dir="-1"><div class="band__track" data-band-track></div></div>
+</section>
+
+<!-- =============================================================== 3. OFERTA TYGODNIA (latarka) -->
+<section id="oferta" class="offer" data-offer>
+  <div class="offer__reveal" aria-hidden="true">
+    <div class="offer__pattern"></div>
+    <div class="offer__ghost" data-offer-ghost>500L</div>
+  </div>
+  <div class="offer__light" aria-hidden="true"></div>
+  <div class="wrap offer__in">
+    <div class="offer__copy">
+      <p class="kicker"><b>01</b><span data-offer-kicker>Oferta tygodnia</span></p>
+      <h2 class="offer__title" data-split data-offer-title></h2>
+      <p class="offer__lead" data-offer-lead></p>
+      <a class="rate rate--dark" data-offer-rate href="#" target="_blank" rel="noopener"></a>
+      <ul class="offer__pts" data-offer-pts></ul>
+      <div class="cd" data-offer-cd>
+        <div class="cd__label" data-offer-cdlabel>Oferta kończy się za</div>
+        <div class="cd__row">
+          <div class="cd__box"><div class="cd__num" data-u="d"></div><div class="cd__u">dni</div></div>
+          <div class="cd__box"><div class="cd__num" data-u="h"></div><div class="cd__u">godz</div></div>
+          <div class="cd__box"><div class="cd__num" data-u="m"></div><div class="cd__u">min</div></div>
+          <div class="cd__box cd__box--s"><div class="cd__num" data-u="s"></div><div class="cd__u">sek</div></div>
+        </div>
+      </div>
+      <div class="offer__buy">
+        <div class="price price--xl"><b data-offer-price></b><s data-offer-old></s><em data-offer-disc></em></div>
+        <p class="low" data-offer-low></p>
+        <div class="offer__btns">
+          <a class="btn btn--y btn--lg" data-offer-link href="#" target="_blank" rel="noopener"><span class="btn__t" data-t="Kup w sklepie">Kup w sklepie</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="btn btn--lineL btn--lg" type="button" data-offer-open><span class="btn__t" data-t="Szczegóły">Szczegóły</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="offer__media">
+      <div class="offer__halo" aria-hidden="true"></div>
+      <img class="offer__img" data-offer-img alt="">
+      <label class="zoom">
+        <span class="zoom__l">Zoom światła</span>
+        <span class="zoom__ends"><span>szeroko pod nogi</span><span>daleko w punkt</span></span>
+        <input type="range" min="0" max="100" value="35" data-offer-zoom aria-label="Zoom światła: szeroko albo w punkt">
+      </label>
+    </div>
+  </div>
+  <p class="offer__hint" aria-hidden="true">Rusz myszką – świecisz jak czołówką</p>
+</section>
+
+<!-- =============================================================== 4. KATEGORIE -->
+<section id="kategorie" class="cats">
+  <div class="wrap">
+    <header class="shead">
+      <div>
+        <p class="kicker kicker--dark"><b>02</b><span>Kategorie</span></p>
+        <h2 class="shead__t" data-split data-cats-title>Wybierz swój sprzęt</h2>
+      </div>
+      <a class="alink" href="#sklep" data-filter-link="all">Zobacz wszystkie produkty <i>→</i></a>
+    </header>
+    <div class="bento" data-bento></div>
+    <div class="chips chips--cats" data-cat-chips></div>
+  </div>
+</section>
+
+<!-- =============================================================== 5. BESTSELLERY -->
+<section id="bestsellery" class="best">
+  <div class="wrap">
+    <header class="shead">
+      <div>
+        <p class="kicker kicker--dark"><b>03</b><span>Bestsellery</span></p>
+        <h2 class="shead__t" data-split data-best-title>Najczęściej kupowane</h2>
+      </div>
+      <div class="rail__nav">
+        <button class="rbtn rbtn--lg" type="button" data-rail-prev aria-label="Poprzednie produkty"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="rbtn rbtn--lg" type="button" data-rail-next aria-label="Następne produkty"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </header>
+  </div>
+  <div class="rail" data-rail><div class="rail__track" data-best-track></div></div>
+  <div class="wrap"><div class="rail__bar"><i data-rail-bar></i></div></div>
+</section>
+
+<!-- =============================================================== 6. DRON (przypięta scena) -->
+<section id="dron" class="drone" data-drone>
+  <div class="drone__bgword" aria-hidden="true"><span data-drone-bgword>46% TANIEJ</span></div>
+  <div class="wrap drone__grid">
+    <div class="drone__steps">
+      <div class="drone__intro">
+        <p class="kicker kicker--dark"><b>04</b><span>Produkt tygodnia</span></p>
+        <h2 class="drone__title" data-split data-drone-title>Dron Iran 2000</h2>
+        <p class="drone__lead" data-drone-lead></p>
+      </div>
+      <div data-drone-list></div>
+      <div class="drone__buy">
+        <div class="price price--xl price--ink"><b data-drone-price></b><s data-drone-old></s><em data-drone-disc></em></div>
+        <p class="low low--ink" data-drone-low></p>
+        <div class="drone__btns">
+          <a class="btn btn--ink btn--lg" data-drone-link href="#" target="_blank" rel="noopener"><span class="btn__t" data-t="Kup teraz">Kup teraz</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="btn btn--lineD btn--lg" type="button" data-drone-open><span class="btn__t" data-t="Szczegóły i parametry">Szczegóły i parametry</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="drone__stage">
+      <div class="drone__view">
+        <svg class="hud" viewBox="0 0 600 600" aria-hidden="true">
+          <g class="hud__corners"><path d="M40 90V40h50M510 40h50v50M560 510v50h-50M90 560H40v-50"/></g>
+          <g class="hud__cross"><circle cx="300" cy="300" r="46"/><path d="M300 236v28M300 336v28M236 300h28M336 300h28"/></g>
+          <g class="hud__horizon" data-hud-horizon><path d="M150 300h110M340 300h110"/><path d="M190 260h40M370 260h40M190 340h40M370 340h40"/></g>
+          <g class="hud__tape"><rect x="200" y="58" width="200" height="26" rx="4"/><g data-hud-tape></g><path d="M300 84v10"/></g>
+          <g class="hud__alt"><rect x="512" y="200" width="44" height="200" rx="4"/><g data-hud-alt></g></g>
+          <text class="hud__rec" x="58" y="122">● REC</text>
+          <text class="hud__txt" x="58" y="520" data-hud-a>DYST 0000 m</text>
+          <text class="hud__txt" x="58" y="544" data-hud-b>V 00 km/h</text>
+          <text class="hud__txt hud__txt--r" x="542" y="520" data-hud-c>LOT 00 min</text>
+          <text class="hud__txt hud__txt--r" x="542" y="544" data-hud-d>GPS ●●●○</text>
+        </svg>
+        <img class="drone__img" data-drone-img alt="">
+        <i class="drone__shadow" aria-hidden="true"></i>
+        <ol class="drone__dots" data-drone-dots aria-label="Kroki"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== 7. WIELKI NAPIS + ZALETY -->
+<section id="gwarancja" class="big">
+  <canvas class="big__smoke" data-smoke aria-hidden="true"></canvas>
+  <div class="big__word" aria-hidden="true">
+    <span class="big__line" data-big-line>do 7 lat</span>
+    <span class="big__line big__line--o" data-big-line>gwarancji</span>
+  </div>
+  <img class="big__fly" data-big-fly alt="" aria-hidden="true">
+  <div class="wrap">
+    <h2 class="sr">Gwarancja, zwroty i wysyłka</h2>
+    <div class="perks" data-perks></div>
+  </div>
+</section>
+
+<!-- =============================================================== 8. NOWOŚCI (taśmociąg) -->
+<section id="nowosci" class="belt">
+  <div class="wrap">
+    <header class="shead">
+      <div>
+        <p class="kicker kicker--dark"><b>05</b><span>Nowości</span></p>
+        <h2 class="shead__t" data-split data-new-title>Świeżo w magazynie</h2>
+      </div>
+      <a class="alink" data-new-link href="https://technoid.pl/pl/new" target="_blank" rel="noopener">Wszystkie nowości <i>↗</i></a>
+    </header>
+  </div>
+  <div class="belt__machine" data-belt>
+    <div class="belt__items" data-belt-items></div>
+    <div class="belt__band" aria-hidden="true"><i class="belt__surface"></i><i class="belt__rollers"></i></div>
+    <div class="belt__legs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <p class="belt__hint wrap">Najedź na produkt, aby zatrzymać taśmę · kliknij, aby zobaczyć szczegóły</p>
+</section>
+
+<!-- =============================================================== 9. CAŁY SKLEP -->
+<section id="sklep" class="shop">
+  <div class="wrap">
+    <header class="shead shead--shop">
+      <div>
+        <p class="kicker kicker--dark"><b>06</b><span>Cały sklep</span></p>
+        <h2 class="shead__t" data-split>Cały sprzęt Technoid</h2>
+        <p class="shop__count"><b data-shop-count>0</b> <span data-shop-count-word>produktów</span></p>
+      </div>
+      <div class="shop__tools">
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Szukaj: dron, latarka, HEPA…" data-shop-q aria-label="Szukaj produktu"></label>
+        <label class="sort"><span>Sortuj</span>
+          <select data-shop-sort aria-label="Sortowanie">
+            <option value="pop">Najpopularniejsze</option>
+            <option value="rabat">Największy rabat</option>
+            <option value="tanio">Cena: od najniższej</option>
+            <option value="drogo">Cena: od najwyższej</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    <div class="chips" data-shop-chips></div>
+    <div class="grid" data-shop-grid></div>
+    <p class="shop__empty" data-shop-empty hidden>Nic nie pasuje do wyszukiwania. Spróbuj innego słowa albo <button type="button" data-shop-reset>pokaż wszystko</button>.</p>
+  </div>
+</section>
+
+<!-- =============================================================== 10. ŚWIĘTA -->
+<section id="swieta" class="xmas" data-xmas>
+  <canvas class="xmas__snow" data-snow aria-hidden="true"></canvas>
+  <div class="wrap xmas__in">
+    <div class="xmas__photo" data-reveal-clip><img data-xmas-img alt=""></div>
+    <div class="xmas__copy">
+      <p class="kicker"><b>07</b><span data-xmas-kicker></span></p>
+      <h2 class="xmas__title" data-split data-xmas-title></h2>
+      <div class="cd cd--xmas" data-xmas-cd>
+        <div class="cd__label">Do końca zamówień przed Wigilią</div>
+        <div class="cd__row">
+          <div class="cd__box"><div class="cd__num" data-u="d"></div><div class="cd__u">dni</div></div>
+          <div class="cd__box"><div class="cd__num" data-u="h"></div><div class="cd__u">godz</div></div>
+          <div class="cd__box"><div class="cd__num" data-u="m"></div><div class="cd__u">min</div></div>
+          <div class="cd__box cd__box--s"><div class="cd__num" data-u="s"></div><div class="cd__u">sek</div></div>
+        </div>
+      </div>
+      <a class="btn btn--y btn--lg" data-xmas-link href="#sklep"><span class="btn__t" data-t="Wybierz prezent" data-xmas-cta>Wybierz prezent</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== 11. DARMOWA DOSTAWA -->
+<section id="dostawa" class="ship" data-ship>
+  <div class="wrap ship__in">
+    <div class="ship__copy">
+      <h2 class="ship__t" data-ship-title>Kup więcej, oszczędzaj więcej</h2>
+      <p class="ship__p" data-ship-text></p>
+    </div>
+    <div class="ship__bar">
+      <div class="ship__road"><i class="ship__fill" data-ship-fill></i>
+        <span class="ship__truck" data-ship-truck aria-hidden="true">
+          <svg viewBox="0 0 120 64"><path class="tr-body" d="M6 12h64v34H6z"/><path class="tr-cab" d="M70 22h22l14 14v10H70z"/><path class="tr-win" d="M76 27h13l9 9H76z"/><text x="12" y="34" class="tr-txt">technoid</text><circle class="tr-wh" cx="24" cy="50" r="8"/><circle class="tr-wh" cx="88" cy="50" r="8"/><circle class="tr-hub" cx="24" cy="50" r="3"/><circle class="tr-hub" cx="88" cy="50" r="3"/></svg>
+          <i class="ship__lines"></i>
+        </span>
+      </div>
+      <div class="ship__legend"><span>0 zł</span><b data-ship-val>0 zł</b><span data-ship-max>99 zł</span></div>
+      <p class="ship__done" data-ship-done>Darmowa dostawa!</p>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== 12. FAQ -->
+<section id="faq" class="faq">
+  <div class="faq__stream" data-stream aria-hidden="true"></div>
+  <div class="wrap faq__in">
+    <h2 class="faq__title" data-split>Najczęściej<br>pytacie</h2>
+    <div class="faq__list" data-faq></div>
+  </div>
+</section>
+
+<!-- =============================================================== 13. POMOC -->
+<section id="kontakt" class="help">
+  <div class="wrap help__in">
+    <div class="help__radar" aria-hidden="true">
+      <i></i><i></i><i></i>
+      <span class="help__pin"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+      <span class="help__city">Nysa</span>
+      <span class="help__sweep"></span>
+    </div>
+    <div class="help__copy">
+      <p class="kicker"><b>08</b><span>Pomoc w wyborze</span></p>
+      <h2 class="help__t" data-split data-help-title></h2>
+      <p class="help__p" data-help-text></p>
+      <div class="help__btns">
+        <a class="btn btn--y btn--xl" data-magnet data-mail-link href="mailto:zamowienia@technoid.pl"><span class="btn__t" data-t="Napisz do nas">Napisz do nas</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></a>
+        <a class="btn btn--lineL btn--xl" data-magnet data-tel-link href="tel:+48882406630"><svg class="btn__ic btn__ic--ring" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="btn__t" data-tel data-t="+48 882 406 630">+48 882 406 630</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div class="ftr__brand">
+        <div class="logo logo--ftr"><span class="logo__txt">technoid<i>.</i>pl</span></div>
+        <p data-ftr-about></p>
+        <div class="pays" data-pays></div>
+      </div>
+      <div class="ftr__cols" data-ftr-cols></div>
+    </div>
+    <div class="ftr__word" aria-hidden="true" data-ftr-word>technoid.pl</div>
+    <div class="ftr__bottom">
+      <p data-ftr-firma></p>
+      <p class="ftr__src" data-ftr-src></p>
+    </div>
+  </div>
+</footer>
+
+<!-- szybki podgląd produktu -->
+<div class="qv" data-qv role="dialog" aria-modal="true" aria-labelledby="qv-title" hidden>
+  <div class="qv__veil" data-qv-close></div>
+  <div class="qv__panel" data-lenis-prevent>
+    <button class="qv__x" type="button" data-qv-close aria-label="Zamknij"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="qv__gal">
+      <div class="qv__main"><img data-qv-img alt=""></div>
+      <div class="qv__thumbs" data-qv-thumbs></div>
+    </div>
+    <div class="qv__info">
+      <p class="qv__cat" data-qv-cat></p>
+      <h3 class="qv__t" id="qv-title" data-qv-title></h3>
+      <a class="rate" data-qv-rate href="#" target="_blank" rel="noopener"></a>
+      <div class="price price--lg"><b data-qv-price></b><s data-qv-old></s><em data-qv-disc></em></div>
+      <p class="low" data-qv-low></p>
+      <ul class="qv__facts" data-qv-facts></ul>
+      <p class="qv__lead" data-qv-lead></p>
+      <ul class="qv__pts" data-qv-pts></ul>
+      <table class="qv__attr" data-qv-attr></table>
+      <div class="qv__btns">
+        <a class="btn btn--y btn--lg" data-qv-link href="#" target="_blank" rel="noopener"><span class="btn__t" data-t="Kup w sklepie">Kup w sklepie</span><svg class="btn__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+      <p class="qv__note">Zamówienie, płatność i dostawa – w sklepie technoid.pl.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

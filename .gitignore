@@ -1,0 +1,11 @@
+# surowe odpowiedzi sklepu z narzedzia/aktualizuj-dane.py – zostają tylko na dysku
+_sklep_cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# pliki systemowe
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,2 @@
+# skrypty .bat zawsze z końcami linii Windows (cmd potrafi źle czytać same LF)
+*.bat text eol=crlf

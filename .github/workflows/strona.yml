@@ -1,0 +1,46 @@
+# Strona na GitHub Pages (https://diketes.github.io/technoid/).
+# Publikuje tylko pliki strony – bez narzędzi, README i pamięci sklepu.
+# Danych ze sklepu tu NIE pobieramy: Shoper blokuje za częste zapytania, więc ceny odświeża się
+# na komputerze (python -I narzedzia/aktualizuj-dane.py --odswiez) i wysyła zwykłym commitem.
+name: Strona na GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# jedno wdrożenie naraz; rozpoczętego nie przerywamy
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  zbuduj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Same pliki strony
+        run: |
+          mkdir _site
+          cp -r index.html css js vendor fonts assets _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  wdroz:
+    needs: zbuduj
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.wdrozenie.outputs.page_url }}
+    steps:
+      - id: wdrozenie
+        uses: actions/deploy-pages@v4
